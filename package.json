@@ -4,7 +4,7 @@
   "private": true,
   "description": "Native macOS command center for tracking agent-driven projects, tasks, follow-ups, and proof.",
   "author": "EthanSK",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/EthanSK/agent-swarm-management",
   "repository": {
     "type": "git",
