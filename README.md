@@ -24,7 +24,7 @@ Currently implemented:
 
 Notion is intended to be the durable source of truth for v1. The local app cache is disposable: it exists for speed, offline reading, and queued writes, not as a second backend.
 
-The source-available goal is that users can bring their own Notion workspace instead of trusting a hosted Agent Swarm backend. Public builds should use Notion OAuth so users authorize in Notion rather than handling raw tokens.
+The open-source goal is that users can bring their own Notion workspace instead of trusting a hosted Agent Swarm backend. Public builds should use Notion OAuth so users authorize in Notion rather than handling raw tokens.
 
 ## Install
 
@@ -168,8 +168,3 @@ Near-term work:
 - Add a formal MCP wrapper/manifest for agent clients.
 - Create the first signed and notarized public release.
 - Add launch-at-login and notification polish.
-
-
-## License
-
-Source-available under [Ethan Source-Available No-Sale Terms 1.0](LICENSE). You can use and modify the covered code, including internally at work, and share it without charge. Selling the software, modified versions, paid access, or bundles requires a separate commercial license. Earlier licenses and third-party rights remain in force. See [scope and release policy](LICENSING.md).
