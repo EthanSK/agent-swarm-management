@@ -35,7 +35,7 @@ There is not a published public release yet. Until the first release is cut, bui
     npm ci
     npm run install:mac
 
-The local install command builds the app, installs it to /Applications/Agent Swarm Management.app, and launches can be verified with:
+The local install command builds the app and calls `scripts/install-app.py` to install it at `/Applications/Agent Swarm Management.app`. It preserves app data and follows the [shared temporary-staging rule](/Users/ethansarif-kattan/.codex/skills/development-workflow/references/macos-app-artifacts.md#temporary-staging-for-installed-apps) and [older-version recovery rule](/Users/ethansarif-kattan/.codex/skills/development-workflow/references/macos-app-artifacts.md#rebuild-older-versions-instead-of-retaining-rollbacks). Sparkle keeps its standard update mechanism. A separately built candidate uses `python3 scripts/install-app.py "/absolute/path/Agent Swarm Management.app"`. After launching normally, verify with:
 
     curl http://127.0.0.1:17391/health
 
